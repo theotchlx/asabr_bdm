@@ -1,0 +1,16 @@
+[project]
+name = "asabr-bdm"
+version = "0.1.0"
+description = "A-SABR bundle dispatcher module for uD3TN via AAP2"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "pyd3tn",
+    "ud3tn-utils",
+    "a-sabr-python",
+]
+
+[tool.uv.sources]
+pyd3tn      = { path = "../ud3tn/pyd3tn" }
+ud3tn-utils = { path = "../ud3tn/python-ud3tn-utils" }
+a-sabr-python = { path = "../A-SABR-Python" }
